@@ -17,6 +17,8 @@ Experienced in:
 Certified in Data Analytics through:
 - AMIT Learning
 - Applied Professionals Syndicate
+- Tech Mind Diploma
+  
 
 ##  Featured Projects
 
